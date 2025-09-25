@@ -1,0 +1,82 @@
+.actionRow {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 32px;
+  flex-wrap: wrap;
+
+  .rejectBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: none;
+    color: #0074e8;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+
+    img {
+      padding-right: 3px;
+      margin-top: 2px;
+    }
+  }
+
+  .actionsGroup {
+    display: flex;
+    gap: 8px;
+
+    button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 14px;
+      border-radius: 6px;
+      padding: 8px 12px;
+      cursor: pointer;
+    }
+
+    .skipBtn {
+      background: none;
+      color: #333;
+      border: 1px solid #ddd;
+    }
+
+    .escalateBtn {
+      background: #ffc107;
+      color: #000;
+      border: none;
+    }
+
+    .completeBtn {
+      background: #0074e8;
+      color: #fff;
+      border: none;
+
+      img {
+        padding-right: 3px;
+        margin-top: 2px;
+      }
+    }
+  }
+
+  /* Mobile styles */
+  @media (max-width: 600px) {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+
+    .actionsGroup {
+      flex-direction: column;
+      width: 100%;
+
+      button {
+        width: 100%;
+      }
+    }
+
+    .rejectBtn {
+      width: 100%;
+    }
+  }
+}

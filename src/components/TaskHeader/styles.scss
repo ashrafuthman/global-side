@@ -1,0 +1,57 @@
+.taskHeader {
+  background: #f0f6fd;
+  width: 100%;
+  border-top-right-radius: 8px;
+  border-top-left-radius: 8px;
+
+  .taskHeaderContent {
+    padding: 16px 24px;
+  }
+
+  .taskTitle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: space-between;
+  }
+
+  .taskTitleLeft {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .taskIconWrapper {
+    background: none;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+  }
+
+  .taskTitleText {
+    font-size: 24px;
+    margin: 0;
+    color: #004d99;
+  }
+
+  .taskProgress {
+    margin: 0;
+    font-size: 12px;
+  }
+
+  .startQueueBtn {
+    border: none;
+    background: #0074e8;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  .taskRule {
+    margin-top: 12px;
+  }
+}

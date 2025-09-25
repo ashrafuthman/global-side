@@ -1,0 +1,37 @@
+.statBox {
+  border-radius: 8px;
+  width: 25%;
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  text-align: center;
+  box-shadow: 0px 1px 5px 0px #0000001f, 0px 2px 2px 0px #00000024, 0px 3px 1px -2px #00000033;
+
+  p {
+    margin: 0;
+  }
+
+  .top {
+    font-size: 12px;
+  }
+
+  .value {
+    font-size: 24px;
+    color: #004d99;
+    font-weight: 600;
+  }
+
+  .bottom {
+    font-size: 12px;
+  }
+}
+
+.statsRow {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  gap: 8px;
+}

@@ -1,0 +1,81 @@
+.taskList {
+  margin-top: 12px;
+
+  .controls {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+
+    input {
+      padding: 8px;
+      border-radius: 8px;
+      background-color: #efefef;
+      border: 1px solid #ddd;
+      flex: 1;
+    }
+
+    select {
+      padding: 8px;
+      border-radius: 8px;
+    }
+  }
+
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 220px;
+    overflow-y: auto;
+
+    .taskItem {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px;
+      border-radius: 8px;
+      background: #fff;
+      cursor: pointer;
+      border: 1px solid #efefef;
+
+      &.current {
+        background: #e8f0ff;
+      }
+
+      .taskInfo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+
+        .contractName {
+          font-size: 14px;
+          font-weight: 600;
+        }
+
+        .taskName {
+          font-size: 13px;
+          color: #555;
+        }
+      }
+
+      .status {
+        text-transform: capitalize;
+
+        &.done {
+          color: #007700;
+        }
+
+        &.escalated {
+          color: #aa6600;
+        }
+
+        &.other {
+          color: #004d99;
+        }
+      }
+    }
+
+    .noTasks {
+      padding: 12px;
+      color: #999;
+    }
+  }
+}

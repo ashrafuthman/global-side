@@ -1,0 +1,61 @@
+.progressCard {
+  border-radius: 8px;
+  margin-top: 16px;
+  width: 50%;
+  height: 221px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-flow: column;
+  gap: 16px;
+  padding: 8px;
+  text-align: center;
+  box-shadow: 0px 1px 5px 0px #0000001f, 0px 2px 2px 0px #00000024, 0px 3px 1px -2px #00000033;
+
+  .progressCircleWrapper {
+    position: relative;
+
+    .progressCircle {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      border-radius: 50%;
+      background: conic-gradient(#0074E8 0deg, #EDEDED 0deg);
+    }
+
+    .progressInner {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #004D99;
+
+      .percent {
+        color: #004D99;
+        margin: 0;
+        font-size: 39px;
+        font-weight: 700;
+        line-height: 1.1;
+      }
+
+      .tasksDone {
+        margin: 0;
+        font-size: 12px;
+        color: black;
+        line-height: 1;
+      }
+    }
+  }
+
+  .remaining {
+    font-size: 14px;
+  }
+}
